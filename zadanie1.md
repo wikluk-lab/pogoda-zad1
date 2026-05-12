@@ -12,7 +12,7 @@
 ## Logi: `docker logs kontener-pogoda`
 ![Logi](img/logs.png)
 
-## Rozmiar obrazu: `docker images | grep pogoda-zad1`
+## Rozmiar obrazu: `docker images pogoda-zad1`
 ![Rozmiar obrazu](img/size.png)
 
 ## Liczba warstw: `docker history pogoda-zad1`
